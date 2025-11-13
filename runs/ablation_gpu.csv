@@ -1,0 +1,4 @@
+model,img_size,epochs,batch,lr,test_acc,test_macroF1,train_time_sec
+cnn,96,10,128,0.0003,0.9805,0.9804,126.3
+cnn,128,15,128,0.0003,0.9630,0.9629,162.5
+mobilenetv2,160,12,128,0.0002,1.0000,1.0000,138.4

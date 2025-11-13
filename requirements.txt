@@ -1,0 +1,15 @@
+# =========================
+# requirements.txt
+# =========================
+# PyTorch (install CUDA build from the official index if needed)
+torch
+torchvision
+torchaudio
+opencv-python
+scikit-learn
+matplotlib
+albumentations
+torchmetrics
+captum
+kaggle
+tqdm
